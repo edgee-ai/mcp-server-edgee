@@ -9,9 +9,9 @@
     "wasm"
   ],
   "license": "Apache-2.0",
-  "author": "Edgee Cloud (https://edgee.cloud)",
-  "homepage": "https://github.com/edgee-cloud/mcp-server-edgee",
-  "bugs": "https://github.com/edgee-cloud/mcp-server-edgee/issues",
+  "author": "Edgee (https://edgee.ai)",
+  "homepage": "https://github.com/edgee-ai/mcp-server-edgee",
+  "bugs": "https://github.com/edgee-ai/mcp-server-edgee/issues",
   "type": "module",
   "module": "./dist/index.js",
   "types": "./dist/index.d.ts",

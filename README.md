@@ -1,10 +1,10 @@
 <div align="center">
 
 <p align="center">
-  <a href="https://www.edgee.cloud">
+  <a href="https://www.edgee.ai">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://cdn.edgee.cloud/img/favicon-dark.svg">
-      <img src="https://cdn.edgee.cloud/img/favicon.svg" height="100" alt="Edgee">
+      <source media="(prefers-color-scheme: dark)" srcset="https://cdn.edgee.ai/img/favicon-dark.svg">
+      <img src="https://cdn.edgee.ai/img/favicon.svg" height="100" alt="Edgee">
     </picture>
     <h1 align="center">Edgee MCP Server</h1>
   </a>
@@ -70,8 +70,8 @@ MCP Server for the Edgee API, enabling organization management, project operatio
 ## Setup
 
 ### Personal Access Token
-[Create an Edgee Personal Access Token](https://www.edgee.cloud/~/account/tokens):
-   - Go to [API tokens](https://www.edgee.cloud/~/account/tokens) (in Account Settings > API Tokens)
+[Create an Edgee Personal Access Token](https://www.edgee.ai/~/account/tokens):
+   - Go to [API tokens](https://www.edgee.ai/~/account/tokens) (in Account Settings > API Tokens)
    - Create a token
      - Give a name to this token
      - Select a validity period of the token you're about to create. If no duration is selected, the token will never expire. 
@@ -157,7 +157,7 @@ Use the edgee-createInvitation tool to invite a user to your organization:
 ### Building from Source
 
 ```bash
-git clone https://github.com/edgee-cloud/mcp-server-edgee.git
+git clone https://github.com/edgee-ai/mcp-server-edgee.git
 cd mcp-server-edgee
 npm install
 npm run build
